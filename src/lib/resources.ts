@@ -49,6 +49,7 @@ export const resources: Resource[] = [
     file: "move-by-move-easy-to-check-easy-to-share.pdf",
     from: "Zerodha episode",
   },
+                      { kind: "pdf", group: "framework", title: "Run the Replaceability Test.", description: "Score how hard you would be to replace on time, rework and who can overrule the decision. Then pick your Monday move and size it to your team. About 20 minutes.", file: "MBM - Replaceability Test Worksheet.pdf", from: "BlackBerry episode" },
   {
     kind: "video",
     group: "video",
