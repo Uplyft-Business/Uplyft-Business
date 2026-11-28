@@ -127,14 +127,14 @@ function Resources() {
     id === "all" ? resources.length : resources.filter((r) => r.group === id).length;
 
   return (
-    <SitePage title="Free checklists, frameworks and videos">
+    <SitePage title="Free worksheets, checklists, frameworks and videos">
       <section className="bg-cream">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-5 px-6 py-16 md:px-8 md:py-20">
           <p className="text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
             Resources
           </p>
           <h1 className="max-w-[900px] text-4xl font-bold leading-[1.1] text-ink md:text-[52px]">
-            Checklists, frameworks and videos from our operators.
+            Worksheets, checklists, frameworks and videos from our operators.
           </h1>
           <p className="max-w-[760px] text-xl font-light leading-normal">
             Free and practical. Each one is something we’d actually use with a client, and most go
