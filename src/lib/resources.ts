@@ -3,10 +3,10 @@
 // file name and group. PDFs open in a viewer on the page; templates download.
 // (Not public/resources/: a folder with the same name as the /resources page makes
 // GitHub Pages redirect the page to the folder.)
-export type Group = "checklist" | "framework" | "video";
+export type Group = "worksheet" | "checklist" | "framework" | "video";
 
 type FileResource = {
-  group: "checklist" | "framework";
+  group: "worksheet" | "checklist" | "framework";
   title: string;
   description: string;
   file: string;
@@ -22,6 +22,11 @@ export const YOUTUBE_URL = "https://www.youtube.com/@MoveByMoveGTM";
 
 // Headings for each group on /resources, in page order.
 export const groups: { id: Group; title: string; intro: string }[] = [
+  {
+    id: "worksheet",
+    title: "Worksheets",
+    intro: "Fill-in sheets that go with each episode. Print them or type straight into the PDF.",
+  },
   {
     id: "checklist",
     title: "Checklists",
@@ -42,14 +47,22 @@ export const groups: { id: Group; title: string; intro: string }[] = [
 export const resources: Resource[] = [
   {
     kind: "pdf",
-    group: "framework",
+    group: "worksheet",
     title: "Easy to check. Easy to share.",
     description:
       "Pick the one question your buyers always ask, answer it in public, and make the answer good enough that they forward it to a colleague. About 30 minutes.",
     file: "move-by-move-easy-to-check-easy-to-share.pdf",
     from: "Zerodha episode",
   },
-                      { kind: "pdf", group: "framework", title: "Run the Replaceability Test.", description: "Score how hard you would be to replace on time, rework and who can overrule the decision. Then pick your Monday move and size it to your team. About 20 minutes.", file: "MBM - Replaceability Test Worksheet.pdf", from: "BlackBerry episode" },
+  {
+    kind: "pdf",
+    group: "worksheet",
+    title: "Run the Replaceability Test.",
+    description:
+      "Score how hard you would be to replace on time, rework and who can overrule the decision. Then pick your Monday move and size it to your team. About 20 minutes.",
+    file: "MBM - Replaceability Test Worksheet.pdf",
+    from: "BlackBerry episode",
+  },
   {
     kind: "video",
     group: "video",
