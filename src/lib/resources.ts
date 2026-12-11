@@ -64,6 +64,15 @@ export const resources: Resource[] = [
     from: "BlackBerry episode",
   },
   {
+    kind: "pdf",
+    group: "worksheet",
+    title: "Hear the lost deal.",
+    description:
+      "Pull ten lost deals, find the moment the buyer's tone shifted, and name the pattern. Then size it to your team and check your recording rules before you press record. About 30 minutes.",
+    file: "MBM - Hear the Lost Deal.pdf",
+    from: "Gong episode",
+  },
+  {
     kind: "video",
     group: "video",
     title: "Move by Move GTM",
